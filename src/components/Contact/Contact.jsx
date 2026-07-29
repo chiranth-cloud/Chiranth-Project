@@ -62,8 +62,8 @@ const Contact = () => {
 
           <div className="info">
             <h4>📍 Bengaluru, Karnataka</h4>
-            <h4>📧 chiranth@example.com</h4>
-            <h4>📞 +91 9876543210</h4>
+            <h4>📧 chiranthakhilesh@gmail.com</h4>
+            <h4>📞 +91 6325478521</h4>
           </div>
         </div>
 

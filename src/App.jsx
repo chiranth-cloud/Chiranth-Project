@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useEffect } from "react";
 import Navbar from './components/Navbar/navbar'
 import Hero from './components/Hero/hero'
 import About from './components/About/about'
@@ -9,11 +9,22 @@ import Footer from './components/Footer/Footer'
 
 
 function App() {
-  const [count, setCount] = useState(0)
+  const [theme, setTheme] = useState("light");
+
+  useEffect(() => {
+    document.body.className = theme;
+  }, [theme]);
+
+  const toggleTheme = () => {
+    setTheme((prev) => (prev === "light" ? "dark" : "light"));
+  };
 
   return (
     <>
-      <Navbar />
+     <Navbar
+        theme={theme}
+        toggleTheme={toggleTheme}
+      />
       <Hero />
       <About />
       <Skills />

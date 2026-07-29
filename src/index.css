@@ -19,3 +19,49 @@ body{
     background: #FFFFFF;
 
 }
+/* Light Theme */
+body.light {
+  background: #ffffff;
+  color: #222;
+}
+
+/* Dark Theme */
+body.dark {
+  background: #121212;
+  color: #ffffff;
+}
+
+/* Hero */
+body.dark .hero {
+  background: linear-gradient(135deg, #111827, #1f2937);
+  color: white;
+}
+
+/* About */
+body.dark .about {
+  background: #1b1b1b;
+  color: white;
+}
+
+/* Skills */
+body.dark .skills {
+  background: #222;
+  color: white;
+}
+
+/* Projects */
+body.dark .projects {
+  background: #1b1b1b;
+  color: white;
+}
+
+/* Contact */
+body.dark .contact {
+  background: #222;
+  color: white;
+}
+
+/* Footer */
+body.dark .footer {
+  background: #111;
+}
