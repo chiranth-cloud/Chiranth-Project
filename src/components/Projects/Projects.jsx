@@ -46,7 +46,6 @@ const Projects = () => {
           Here are some of the projects I've built while learning and improving
           my web development skills.
         </p>
-
         <div className="projects-grid">
 
           {projects.map((project) => (
