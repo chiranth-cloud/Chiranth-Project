@@ -4,7 +4,7 @@ const projects = [
   {
     id: 1,
     title: "Weather App",
-    image: "/images/weather.webp",
+    image: "/project11.webp",
     description:
       "A responsive weather application that fetches real-time weather data using the OpenWeather API.",
     tech: ["React", "CSS", "API"],
@@ -15,7 +15,7 @@ const projects = [
   {
     id: 2,
     title: "Netflix Clone",
-    image: "/images/netflix.png",
+    image: "/netflix clone.png",
     description:
       "A Netflix-inspired movie streaming interface with responsive UI and movie listings.",
     tech: ["React", "Firebase", "CSS"],
@@ -26,7 +26,7 @@ const projects = [
   {
     id: 3,
     title: "Music Player",
-    image: "/images/music-player.png",
+    image: "/music player.png",
     description:
       "Modern music player with play, pause, playlists, and responsive design.",
     tech: ["JavaScript", "HTML", "CSS"],

@@ -40,7 +40,7 @@ const Hero = () => {
 
       <div className="hero-image">
         <img
-          src="/images/profile.jpg"
+          src="/profilepic.JPG"
           alt="Chiranth"
         />
       </div>
