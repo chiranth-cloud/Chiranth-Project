@@ -1,16 +1,45 @@
-# React + Vite
+# 🌐 Chiranth's Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to my personal portfolio website!
 
-Currently, two official plugins are available:
+This portfolio was created to showcase my projects, skills, interests, and learning journey as an AIML student.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Live Website
 
-## React Compiler
+🌐 **[Visit My Portfolio](https://chiranthportfolio.netlify.app)**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Built With
 
-## Expanding the ESLint configuration
+* React
+* Vite
+* JavaScript
+* HTML
+* CSS
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Features
+
+* Personal introduction
+* Skills and technologies
+* Project showcase
+* About section
+* Contact section
+* Responsive design
+
+## 📂 Project Structure
+
+The project is organized using React components and follows a simple, clean structure for easy maintenance and future updates.
+
+## 🎯 Purpose
+
+The main purpose of this project is to create a personal space where I can showcase my work, projects, skills and future achievements.
+
+## 📌 Future Improvements
+
+* Add more projects
+* Add certifications
+* Add more interactive features
+* Continue improving the design and user experience
+
+---
+
+⭐ If you find this project interesting, feel free to explore the repository!
